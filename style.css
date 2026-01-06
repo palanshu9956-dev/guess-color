@@ -1,0 +1,61 @@
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Body ===== */
+body {
+    min-height: 100vh;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+/* ===== Color Code ===== */
+#color-code {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 15px 30px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+/* ===== Score ===== */
+h4 {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+#score {
+    font-weight: bold;
+    color: #ffeb3b;
+}
+
+/* ===== Options Container ===== */
+#options-container {
+    display: grid;
+    grid-template-columns: repeat(3, 70px);
+    gap: 12px;
+}
+
+/* ===== Color Boxes ===== */
+#options-container > div {
+    height: 70px;
+    width: 70px;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ===== Hover Effect ===== */
+#options-container > div:hover {
+    transform: scale(1.15);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
